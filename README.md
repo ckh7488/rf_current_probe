@@ -8,29 +8,31 @@ Ethernet VNA 지그는 별도 보드입니다. B-RJ2 공통 발룬 보드는 RJ4
 
 *A19 조립 FreeCAD 원본을 렌더링했습니다. 가운데에 프로브 헤드와 평판 교정 PCB가 있고, 양쪽에 케이블 클램프가 있습니다.*
 
-## 2026-11-20 기준 진행 상황
+## 2026-12-15 기준 진행 상황
 
 | 작업 | 확인한 범위 | 다음 확인 |
 | --- | --- | --- |
 | 설계·입고 | Head A04 SMA R2, Fixture A03 SMA R2, B-RJ2 PCB 4종과 A19/A18/C10 출력 15종 20개를 10월 21일 입고 기준과 대조했습니다. | [제작 원본·설치 수량·해시](docs/CURRENT_BUILD.md) |
-| 실물 조립 | 10월 26일 클램프 유격으로 사용을 보류했습니다. 10월 27일 이관 기록상 권선 접속은 약 3 MΩ 보고 이후 확인이 남아 있습니다. | [실물 확인 순서와 기록](docs/CURRENT_READINESS.md#실물-조립과-도통) |
-| 프로브 교정지그 | A03의 수직·직각 SMA 모델을 1–150 MHz에서 비교했습니다. 개체별 교정에 필요한 출력 기준 분석 코드와 합성 시험을 갖췄습니다. | [수치 검증 결과](selected-evidence/sma-simulation/REPORT.md) · [실측·교정 절차](analysis/OUTPUT_REFERENCE.md) |
-| Ethernet VNA | B-RJ2의 24개 단자 구동을 완료했고, 보드 한 장에서 비교할 4개 응답을 1–200 MHz에서 저장했습니다. | [사전 예측과 원시 파형](selected-evidence/ethernet-vna-prediction-v1/README.md) · [네 결선과 실측 비교](measurements/ethernet-vna/README.md) |
+| 실물 조립 | 10월 28일 납땜부 재확인 값은 2.1 Ω으로 보고됐습니다. 움직임에 따른 안정성은 미확인이며 클램프는 사용 보류입니다. | [도통과 클램프](docs/CURRENT_READINESS.md#실물-조립과-도통) |
+| RF 프로브·지그 | 헤드 단독 입력 임피던스 봉우리는 24.13 MHz에서 재현됐습니다. 전달의 75–79 MHz 굴곡은 접지선·동축 배치와 수신 경로에 따라 달라졌습니다. | [실측·해석 대조](measurements/bench-2026/README.md) · [출력 기준 교정](analysis/OUTPUT_REFERENCE.md) |
+| 하네스 관찰 | 센서 전원·회전별 RF 전압과 수신 기록을 비교했습니다. 10월 30일 한 프레임에서 패킷 5개가 빠졌고 지속 단절의 원인은 미확정입니다. | [관찰 일지와 기록 공백](measurements/bench-2026/observation/README.md) |
+| Ethernet VNA | 10월 22일 두 지그와 랜선의 13개 스윕이 있습니다. 11월 17일 B-RJ2 한 장의 사전 예측 4개를 저장했고 해당 결선의 실측은 남아 있습니다. | [두 장 실측](measurements/bench-2026/ethernet/README.md) · [한 장 예측](selected-evidence/ethernet-vna-prediction-v1/README.md) · [다음 결선](measurements/ethernet-vna/README.md) |
 
-공개 Git에 등록된 개체별 RF 실측 세션은 **0건**입니다. 프로브의 유효 대역과 불확도는 실제 SMA·권선·기준면을 기록한 개체별 교정으로 정합니다. B-RJ2의 실측 비교는 프로브 조립과 별도로 진행할 수 있습니다.
+**[실험 인계](measurements/bench-2026/README.md)**에 10월 22일~11월 6일의 [Touchstone 96개](measurements/bench-2026/sweeps.csv)와 [스코프 원본 파형 29개](measurements/bench-2026/scope/waveforms.csv)를 모았습니다. 현재 확인한 범위는 조건별 상대 응답과 표시 전압입니다. 절대 전달 임피던스와 전류 환산에는 실제 수신 경로의 교정과 불확도 검토가 남아 있습니다.
 
 ## 처음 보는 에이전트의 진입 순서
 
 1. [AGENTS.md](AGENTS.md)와 [현재 진행 상태](docs/CURRENT_READINESS.md)에서 프로젝트 범위, 완료 조건, 남은 실물 확인을 읽습니다.
 2. [제작 기준](docs/CURRENT_BUILD.md)에서 PCB·3D 출력 원본을 선택합니다. [문서 색인](docs/DOCUMENT_INDEX.md)에는 백서, 설계 결정, 벤치 절차와 날짜별 기록이 있습니다.
-3. 새 측정은 개체 ID와 조건을 갖춘 별도 세션으로 추가합니다. [RF 프로브 분석](analysis/README.md) · [Ethernet VNA 비교](measurements/ethernet-vna/README.md)
+3. [실험 상태와 대표 파일](measurements/bench-2026/handoff.json)에서 이미 수행한 측정과 미확인 조건을 구별합니다. [RF 프로브 분석](analysis/README.md)과 [Ethernet VNA 비교](measurements/ethernet-vna/README.md)는 새 개체·결선별 세션으로 이어갑니다.
 
 ## Git만으로 확인할 수 있는 것
 
-Linux 또는 Git Bash에서 `sha256sum -c release/design.sha256`을 실행하면 제작 기준의 공개 설계 파일 84개를 대조할 수 있습니다. 오프라인 분석 시험과 B-RJ2 파형 재계산은 Python 3.12.6에서 확인했습니다. 저장소 루트에서 실행합니다.
+Linux 또는 Git Bash에서 `sha256sum -c release/design.sha256`을 실행하면 제작 기준의 공개 설계 파일 84개를 대조할 수 있습니다. Python 3.12에서 실험 자료의 해시·수치, 오프라인 분석 시험과 B-RJ2 파형 재계산을 확인할 수 있습니다. 저장소 루트에서 실행합니다.
 
 ```sh
 python -m pip install -r analysis/requirements.txt
+python -B measurements/bench-2026/verify.py
 python -B -m pytest tests measurements/ethernet-vna -q -p no:cacheprovider
 python -B selected-evidence/ethernet-vna-prediction-v1/verify.py --numerical
 ```

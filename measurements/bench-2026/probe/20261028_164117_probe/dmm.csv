@@ -1,0 +1,5 @@
+timestamp,test,reading,unit,probe_short_baseline_ohm,contact_points,motion_stable,photo,notes
+,lead_short,0.7~0.8,ohm,0.7~0.8,probe_tip_to_probe_tip,,,USER_REPORTED received 2026-10-28 KST; measurement timestamp and meter model/range/REL state unknown
+,solder_pad_pair,0,ohm,0.7~0.8,S+ solder metal to S- solder metal,,,USER_REPORTED; exact displayed precision and unit annunciator unconfirmed; lower than reported lead baseline; requires same-mode comparison
+,head_sma_center_shell,1.2~1.6,ohm,0.7~0.8,head SMA center to shell,,,USER_REPORTED; ohm unit inferred from question context; motion stability unreported
+,solder_pad_pair_recheck,2.1,ohm,,S+ solder metal to S- solder metal,,,USER_REPORTED latest recheck; contact points inferred from ongoing question about test 2; contemporaneous lead baseline and motion stability unreported; previous 0 retained

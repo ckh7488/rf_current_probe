@@ -1,0 +1,1704 @@
+{
+  "through": {
+    "source_record": "measurements/processed/20261029_head_insertion_effect/summary.json",
+    "source_sha256": "bfe5c6f4ab93c862015d37172097a4f3a85d83c731cbe1478b300fcc3de84236",
+    "classification": "MEASURED_HEAD_INSERTION_EFFECT_WITH_PROVISIONAL_CALIBRATION",
+    "additional_loss_db_range_1_150MHz": [
+      0.13479256804021486,
+      2.9127171645244925
+    ],
+    "static_loaded_repeat_1_150MHz": {
+      "max_S21_magnitude_difference_db": 0.026583493534211078,
+      "max_S21_phase_difference_deg": 0.12671213738935996,
+      "physical_remounting_repeats": 0
+    },
+    "loaded_reciprocity_1_150MHz": {
+      "max_magnitude_difference_db": 0.05022231465045532,
+      "max_phase_difference_deg": 0.2534918766075877
+    },
+    "absolute_zt_status": "NOT_MEASURED"
+  },
+  "empty_fixture_vs_openems": {
+    "source_record": "measurements/processed/20261029_empty_fixture_vs_openems/summary.json",
+    "source_sha256": "fca85a1de14e4f38ed2c249ea113660195f84c949bc724267b5c9485cea68275",
+    "classification": "MEASURED_ASSEMBLY_VS_SIMULATED_APPROXIMATION_RAW_COMPARISON",
+    "comparison_frequency_range_hz": [
+      1000000.0,
+      150000000.0
+    ],
+    "measured_sha256": "11604681e32339768ef60d2757ad66f5bf353f09c474bd618fd10a919168f48b",
+    "simulated_sha256": "e20c852052e6a776d9b38665b135433cd0e4a2fecb2110fb217a305edd5c8b7f",
+    "S21_max_abs_measured_minus_simulated_db_1_150MHz": 0.13092211033460754,
+    "S21_max_abs_raw_phase_difference_deg_1_150MHz": 14.162233597765383,
+    "reference_planes_matched_and_mating_adapters_deembedded": false
+  },
+  "loaded_model": {
+    "source_record": "measurements/processed/20261029_loaded_model_vs_measurement/summary.json",
+    "source_sha256": "f4e2bd91c1ac5c1a6ee70b533d436f4460f30ece86e705fdb9dc77769a088c8a",
+    "classification": "MEASURED_VS_ARCHIVED_SIMULATED_NOMINAL_LOADED_ASSEMBLY",
+    "comparison_status": "APPROXIMATE_SCOPE_COMPARISON_NOT_MODEL_ACCURACY_VALIDATION",
+    "interpolation": "Complex-linear where off grid; no gain/phase/offset fitting or normalization",
+    "model_finite_window_audit_pass_points": 208,
+    "model_mesh_convergence_verified": false,
+    "model_reference": "Common ideal pad feed; not physical SMA connector mating face",
+    "model_peak_near_75MHz_reproduced_in_saved_samples": false,
+    "model_sampling_around_75MHz": "Approximately 2.3 MHz spacing; not a dense narrow-resonance check"
+  },
+  "R05_initial": {
+    "source_record": "measurements/processed/20261029_probe_transfer_checkpoint/summary.json",
+    "source_sha256": "c12a8a275a594bd4d6b87e8e84482c38f2b47290ae5d87927d11abfbe36eb5de",
+    "classification": "MEASURED_SOURCE_TO_HEAD_TRANSFER_WITH_PROVISIONAL_CALIBRATION",
+    "frequency_range_hz": [
+      1000000.0,
+      200000000.0
+    ],
+    "local_feature_70_80MHz": {
+      "minimum_frequency_hz": 73883750.0,
+      "minimum_S21_db": -18.64841258938405,
+      "maximum_frequency_hz": 75873750.0,
+      "maximum_S21_db": -15.411189640733376,
+      "span_db": 3.2372229486506754,
+      "interpretation": "Resonance-like assembly feature seen in both excitation directions; physical cause and remounting repeatability unverified"
+    },
+    "absolute_zt_status": "NOT_MEASURED",
+    "current_in_amperes_status": "NOT_DERIVED"
+  },
+  "five_cycles": {
+    "source_record": "measurements/processed/20261029_core_openclose_repeats/final_review/summary.json",
+    "source_sha256": "b3b8d2dd04a025c16a8a6af51bd2322591a6e8f9da241d2942f4bc48bb52fcbb",
+    "classification": "MEASURED_FIVE_CORE_OPEN_CLOSE_CYCLES_WITH_SEPARATE_STATIC_CHECKS",
+    "physical_cycles": 5,
+    "static_captures": 5,
+    "five_main_only": {
+      "maximum_pointwise_full_span_1_150MHz": {
+        "value_db": 3.563213003189226,
+        "frequency_hz": 75376250.0
+      },
+      "maximum_half_span_best_center_envelope_1_150MHz": {
+        "value_db": 1.781606501594613,
+        "frequency_hz": 75376250.0
+      },
+      "maximum_deviation_from_pointwise_dB_mean_1_150MHz": {
+        "value_db": 2.7503774443237248,
+        "frequency_hz": 75376250.0
+      },
+      "maximum_pointwise_full_span_outside70_80MHz_1_150MHz": {
+        "value_db": 0.5638091669166094,
+        "frequency_hz": 1000000.0
+      },
+      "maximum_pointwise_full_span_70_80MHz": {
+        "value_db": 3.563213003189226,
+        "frequency_hz": 75376250.0
+      },
+      "max_pairwise_phase_span_deg_1_150MHz": 22.95086569671563
+    },
+    "max_recorded_same_state_group_span_envelope_1_150MHz": {
+      "value_db": 0.2920671091139404,
+      "frequency_hz": 76246875.0
+    },
+    "repeatability_goal_screen": {
+      "source": "project/docs/RF_CURRENT_PROBE_WHITEPAPER.md section14.5",
+      "target_1_150MHz_plus_minus_db": 1.0,
+      "method": "Full span greater than2dB cannot fit within any single +/-1dB envelope. Best-center half-span and deviation from mean reported separately; no mean/gain fitting applied to raw curves.",
+      "sample_segments_where_five_main_full_span_exceeds2dB": [
+        {
+          "first_sample_hz": 74754375.0,
+          "last_sample_hz": 75998125.0,
+          "sample_count": 11,
+          "max_full_span_db": 3.563213003189226
+        }
+      ],
+      "failing_sample_count": 11,
+      "assessment": "LOCAL_75MHZ_ASSEMBLY_RESPONSE_DOES_NOT_MEET_SINGLE_PLUS_MINUS1DB_ENVELOPE_IN_THIS_TRIAL; OTHER_BANDS_NOT_ABSOLUTE_ACCURACY_QUALIFIED"
+    }
+  },
+  "four_position_matched": {
+    "source_record": "measurements/processed/20261029_deliberate_position_match/supplementary_final04/summary.json",
+    "source_sha256": "0e3462aa486663d531eadba1e69c2533c62a426b2fdd114109b2e67a2164c6f2",
+    "classification": "MEASURED_SUPPLEMENTARY_FINAL_OPEN_CLOSE_CONFIRMATION_OF_ACCEPTED_POSITION_MATCHING_METHOD",
+    "total_full_open_close_position_matched_cycles": 4,
+    "new_static_checks": 1,
+    "four_main_pointwise_full_span_1_150MHz": {
+      "value_db": 0.11039996255036932,
+      "at_frequency_hz": 75500625.0,
+      "amplitude_max_to_min_ratio": 1.0127913841409752
+    },
+    "four_main_pointwise_full_span_outside70_80MHz_1_150MHz": {
+      "value_db": 0.09343663921082701,
+      "at_frequency_hz": 1000000.0,
+      "amplitude_max_to_min_ratio": 1.0108153583103432
+    },
+    "four_main_max_pairwise_phase_span_deg_1_150MHz": 0.7356787427735114
+  },
+  "bare_retained": {
+    "source_record": "measurements/processed/20261105_bare_head_pcb_verified/summary.json",
+    "source_sha256": "12b403304ea03cb0760c3e5c491a2034b3db93c3760a91700238632b5d327af8",
+    "classification": "MEASURED_BARE_PCB_S11_WITH_CALCULATED_OPEN_REFERENCE_DIAGNOSTIC",
+    "sequence": [
+      "bare_pcb01",
+      "bare_pcb02",
+      "open_cable01",
+      "bare_pcb03_reconnected"
+    ],
+    "open_reference_passivity_residual": {
+      "minimum_abs_S11": 1.0027065788983385,
+      "maximum_abs_S11": 1.013370847879784
+    },
+    "mean_incremental_capacitance_pF": {
+      "band_MHz": [
+        30.0,
+        150.0
+      ],
+      "minimum": 3.373844218451058,
+      "median": 3.4060989558734893,
+      "maximum": 3.566675841536654
+    },
+    "absolute_capacitance_accuracy_certified": false
+  },
+  "P1_OSL": {
+    "source_record": "measurements/processed/20261105_complete_head_s11_verified/summary.json",
+    "source_sha256": "0feeace61795c9d0ee101159cc53e27677ef8312b164102e95464a5c27ec3ccd",
+    "classification": "MEASURED_COMPLETE_EMPTY_CLOSED_HEAD_S11_AND_CALCULATED_FROZEN_MODEL_COMPARISON",
+    "measurement": {
+      "band_MHz": [
+        1,
+        200
+      ],
+      "points": 1601,
+      "source_dBm": -20,
+      "IFBW_Hz": 1000,
+      "averages": 4
+    },
+    "calibration": "Fresh P1 OSL_1 at cable end; retained ideal-standard models; P2/through not refreshed",
+    "direct_OSL_frame_complete_head": [
+      {
+        "absZ_peak_MHz": 24.13375,
+        "absZ_peak_ohm": 1869.6476493771709,
+        "X_positive_to_negative_zero_MHz": [
+          22.54399684061444
+        ]
+      },
+      {
+        "absZ_peak_MHz": 24.13375,
+        "absZ_peak_ohm": 1860.9457577616195,
+        "X_positive_to_negative_zero_MHz": [
+          22.505501056226652
+        ]
+      }
+    ],
+    "open_admittance_subtracted_diagnostic_only": [
+      {
+        "absZ_peak_MHz": 21.770625,
+        "absZ_peak_ohm": 1896.2797282831932,
+        "X_positive_to_negative_zero_MHz": [
+          20.00115092817855
+        ]
+      },
+      {
+        "absZ_peak_MHz": 21.770625,
+        "absZ_peak_ohm": 1883.3791214157695,
+        "X_positive_to_negative_zero_MHz": [
+          19.98481736124043
+        ]
+      }
+    ],
+    "spare_PCB_C_pF_30_to150MHz_direct_OSL_frame": {
+      "band_MHz": [
+        30.0,
+        150.0
+      ],
+      "minimum": 2.592725631373081,
+      "median": 2.622236262423013,
+      "maximum": 2.712156581135015
+    },
+    "spare_PCB_C_pF_30_to150MHz_relative_to_bare_cable": {
+      "band_MHz": [
+        30.0,
+        150.0
+      ],
+      "minimum": 3.3917161101399125,
+      "median": 3.430365054311,
+      "maximum": 3.545443376147869
+    },
+    "bare_cable_apparent_C_pF_30_to150MHz": {
+      "band_MHz": [
+        30.0,
+        150.0
+      ],
+      "minimum": -0.8635518645206491,
+      "median": -0.8066573293504907,
+      "maximum": -0.7885186140421714
+    },
+    "same_fitted_LOAD_recheck": {
+      "independent_accuracy_validation": false,
+      "max_S11_dB": -61.793401658127145,
+      "R_ohm_range": [
+        49.921483269623955,
+        50.062852043858335
+      ],
+      "X_ohm_range": [
+        -0.04601507435377519,
+        0.021017058206423998
+      ]
+    },
+    "prospective_prediction_frozen_at": "2026-11-05T14:26:06.308034+09:00",
+    "predictions_preceded_both_new_head_captures": true,
+    "models_no_refit_to_new_head": [
+      {
+        "name": "PCB_CAPACITANCE_ONLY",
+        "additional_effective_capacitance_pF": 0.0,
+        "predicted_absZ_peak_MHz": 30.725625,
+        "predicted_absZ_peak_ohm": 2003.8713079542943,
+        "predicted_X_zero_MHz": [
+          26.92926300900138
+        ],
+        "comparison_to_first_new_head_no_refit": {
+          "band_MHz": [
+            10,
+            50
+          ],
+          "complex_Z_relative_RMS": 0.3761542423840973,
+          "complex_S11_RMS": 0.02041846733873342,
+          "peak_frequency_error_MHz": 6.591875000000002,
+          "peak_magnitude_error_percent": 7.179088456685245
+        }
+      },
+      {
+        "name": "WITH_HISTORICAL_EFFECTIVE_REMAINDER",
+        "additional_effective_capacitance_pF": 1.205334526771086,
+        "predicted_absZ_peak_MHz": 24.13375,
+        "predicted_absZ_peak_ohm": 1857.5878655404451,
+        "predicted_X_zero_MHz": [
+          21.259569884927522
+        ],
+        "comparison_to_first_new_head_no_refit": {
+          "band_MHz": [
+            10,
+            50
+          ],
+          "complex_Z_relative_RMS": 0.0688610715859852,
+          "complex_S11_RMS": 0.004247839035890301,
+          "peak_frequency_error_MHz": 0.0,
+          "peak_magnitude_error_percent": -0.6450297648727066
+        }
+      }
+    ],
+    "25MHz_internal_component_cause_uniquely_confirmed": false
+  },
+  "frozen_prediction": {
+    "source_record": "measurements/processed/20261105_whole_head_prediction_frozen/prediction.json",
+    "source_sha256": "1a0d8c45f0f6c7878e0f7fdcda159cb135d3c23795a0a53252e650f5227e786d",
+    "classification": "PROSPECTIVE_CALCULATED_PREDICTIONS_NO_NEW_WHOLE_HEAD_CAPTURE_YET",
+    "frozen_at": "2026-11-05T14:26:06.308034+09:00",
+    "winding_scale": 25,
+    "scale_basis": "Assumed unchanged intended5turn winding, N squared; manufacturer typicalN1 data",
+    "new_bare_PCB_indicated_C_pF": 2.622236262423013,
+    "historical_fitted_total_effective_C_pF": 3.827570789194099,
+    "second_model_extra_C_is_not_a_measured_winding_capacitance": true,
+    "no_new_whole_head_data_used_to_fit_parameters": true
+  },
+  "114MHz": {
+    "source_record": "reviews/complete_probe_20261105/head114_bare_open_load_control_audit.json",
+    "source_sha256": "3b9ddca7698a28d950d9df489b65cec6c23c72cb05f31f8907fb0ffb260f3ba7",
+    "classification": "MEASURED_PREEXISTING_BARE_OPEN_LOAD_CONTROLS_FOR_HEAD114_NOT_NEW_RF",
+    "control_excursion_range": [
+      0.00015145041385465933,
+      0.0003137179146781818
+    ],
+    "head_excursion_range": [
+      0.05616436859924543,
+      0.059069266424281404
+    ],
+    "control_holdout_improvement_max": 1.0775770102107491,
+    "head_holdout_improvement_min": 48.81460399539148,
+    "interpretation": "Completeheadfeature114isnotpresentatcomparableamplitudeinblankPCB/open/loadcontrols. Thisdoesnotaloneidentifyinternalcoilversusexteriorcommon-modepath."
+  },
+  "interventions": {
+    "source_record": "reviews/complete_probe_20261105/physical_interventions.json",
+    "source_sha256": "0d17c686dbadfc97416fa1cebbfef160977b337f1478ad0a1d3fa25454544a46",
+    "classification": "MEASURED_PHYSICAL_INTERVENTIONS_WITH_CALCULATED_MODAL_FITS",
+    "captures": [
+      {
+        "file": "card_A2_restored_narrow_Pm20_01.s2p",
+        "sha256": "ad463fb051d43bcaa8ae0c0c9e9a95d83a8e6221bca9167f29f89354980bff42",
+        "at": "2026-11-05T18:16:56.265408+09:00",
+        "label": "A2 narrow",
+        "core": "aligned",
+        "ruler": "present",
+        "native_ports": {
+          "P1": "probe direct, no pad",
+          "P2": "jig, opposite external50ohm"
+        },
+        "fit": {
+          "frequency_MHz": 78.49874441382931,
+          "halfwidth_MHz": 1.2367599456556488,
+          "Q": 31.735643076722717,
+          "degree": 2,
+          "band_MHz": [
+            72,
+            86
+          ],
+          "max_complex_error": 0.006082409898793447,
+          "holdout_max_complex_error": 0.006082409898793447,
+          "holdout_S12_error_dB": 0.20016352791604552,
+          "abs_residue": [
+            [
+              0.05304227430896644,
+              0.09568117729553495
+            ],
+            [
+              0.09500100546152171,
+              0.17054873897051726
+            ]
+          ],
+          "residue_rank_ratio": 0.005194524759316499
+        },
+        "fit_limits": "Common pole + smooth polynomial is a descriptive fit; fitted center is not the magnitude maximum."
+      },
+      {
+        "file": "card_A2_restored_wide_Pm20_01.s2p",
+        "sha256": "08cce5e8cc482b4a2b8f93ea254a6a15e77c9c63a0faad1a10760317a6b87572",
+        "at": "2026-11-05T18:16:18.680055+09:00",
+        "label": "A2 cards removed, aligned",
+        "core": "aligned",
+        "ruler": "present",
+        "native_ports": {
+          "P1": "probe direct, no pad",
+          "P2": "jig, opposite external50ohm"
+        },
+        "fit": {
+          "frequency_MHz": 78.48115835606455,
+          "halfwidth_MHz": 1.2500810166031158,
+          "Q": 31.390428825694777,
+          "degree": 2,
+          "band_MHz": [
+            72,
+            86
+          ],
+          "max_complex_error": 0.0024683369489762914,
+          "holdout_max_complex_error": 0.0024683369489762914,
+          "holdout_S12_error_dB": 0.11800080550045591,
+          "abs_residue": [
+            [
+              0.053538865187745,
+              0.0959392744400162
+            ],
+            [
+              0.09574614485369913,
+              0.17088612411301224
+            ]
+          ],
+          "residue_rank_ratio": 0.005051123906581013
+        },
+        "fit_limits": "Common pole + smooth polynomial is a descriptive fit; fitted center is not the magnitude maximum.",
+        "apparent_loaded_probe_L_at_1MHz_uH": 23.379865406022933,
+        "jig_to_probe_transfer_1MHz_dB": -15.303015832498195,
+        "low_frequency_limit": "Apparent1MHz inductance at matched-jig-loaded probe port; not a constant L at75MHz."
+      },
+      {
+        "file": "card_B_narrow_Pm20_01.s2p",
+        "sha256": "cd40e2e3a06abf161751606b9751d284d112aba0afac2b3c5ba6a25a60d92293",
+        "at": "2026-11-05T18:13:51.552251+09:00",
+        "label": "B card at both seams, narrow",
+        "core": "card_both_seams",
+        "ruler": "present",
+        "native_ports": {
+          "P1": "probe direct, no pad",
+          "P2": "jig, opposite external50ohm"
+        },
+        "fit": {
+          "frequency_MHz": 78.42857387983217,
+          "halfwidth_MHz": 1.1329155220254048,
+          "Q": 34.613601965493004,
+          "degree": 2,
+          "band_MHz": [
+            72,
+            86
+          ],
+          "max_complex_error": 0.0066222927987774636,
+          "holdout_max_complex_error": 0.006179575133886237,
+          "holdout_S12_error_dB": 0.2628585551199073,
+          "abs_residue": [
+            [
+              0.04761394026056852,
+              0.08965324464018344
+            ],
+            [
+              0.08909366444894612,
+              0.16676137135801822
+            ]
+          ],
+          "residue_rank_ratio": 0.004717963407779973
+        },
+        "fit_limits": "Common pole + smooth polynomial is a descriptive fit; fitted center is not the magnitude maximum."
+      },
+      {
+        "file": "card_B_wide_Pm20_01.s2p",
+        "sha256": "29e3b3ff9f80d14fb52bb519b97966be13222fb6fabd1126971dcaa8cf276f0b",
+        "at": "2026-11-05T18:12:50.843397+09:00",
+        "label": "B card at both seams",
+        "core": "card_both_seams",
+        "ruler": "present",
+        "native_ports": {
+          "P1": "probe direct, no pad",
+          "P2": "jig, opposite external50ohm"
+        },
+        "fit": {
+          "frequency_MHz": 78.43356854441299,
+          "halfwidth_MHz": 1.1369975923062186,
+          "Q": 34.4915279835039,
+          "degree": 2,
+          "band_MHz": [
+            72,
+            86
+          ],
+          "max_complex_error": 0.005194697110528558,
+          "holdout_max_complex_error": 0.005194697110528558,
+          "holdout_S12_error_dB": 0.13581289478360656,
+          "abs_residue": [
+            [
+              0.048024120944230954,
+              0.09000393153691563
+            ],
+            [
+              0.08966171902034883,
+              0.16761170737164416
+            ]
+          ],
+          "residue_rank_ratio": 0.0046826008873849505
+        },
+        "fit_limits": "Common pole + smooth polynomial is a descriptive fit; fitted center is not the magnitude maximum.",
+        "apparent_loaded_probe_L_at_1MHz_uH": 8.645715536770798,
+        "jig_to_probe_transfer_1MHz_dB": -19.15085595101938,
+        "low_frequency_limit": "Apparent1MHz inductance at matched-jig-loaded probe port; not a constant L at75MHz."
+      },
+      {
+        "file": "closure_check_current_wide_Pm20_01.s2p",
+        "sha256": "2918366c27760eb7203dd90affad5e063827e55b901d4b80bd8db1b113432682",
+        "at": "2026-11-05T18:04:40.221460+09:00",
+        "label": "A1 aligned closure",
+        "core": "aligned",
+        "ruler": "present",
+        "native_ports": {
+          "P1": "probe direct, no pad",
+          "P2": "jig, opposite external50ohm"
+        },
+        "fit": {
+          "frequency_MHz": 78.57249189907847,
+          "halfwidth_MHz": 1.0981673162639127,
+          "Q": 35.77437187185229,
+          "degree": 2,
+          "band_MHz": [
+            72,
+            86
+          ],
+          "max_complex_error": 0.003716028167527947,
+          "holdout_max_complex_error": 0.0027570345345411026,
+          "holdout_S12_error_dB": 0.20061127058679645,
+          "abs_residue": [
+            [
+              0.05121614893264549,
+              0.09353849639542074
+            ],
+            [
+              0.09273700272934797,
+              0.16868358196059322
+            ]
+          ],
+          "residue_rank_ratio": 0.004760619349291982
+        },
+        "fit_limits": "Common pole + smooth polynomial is a descriptive fit; fitted center is not the magnitude maximum.",
+        "apparent_loaded_probe_L_at_1MHz_uH": 19.956970995414913,
+        "jig_to_probe_transfer_1MHz_dB": -15.606708142345378,
+        "low_frequency_limit": "Apparent1MHz inductance at matched-jig-loaded probe port; not a constant L at75MHz."
+      },
+      {
+        "file": "core_open_C_narrow_Pm20_01.s2p",
+        "sha256": "88b02fff07b1a37ec410d2edf8b93816ebb854078dfc077c361a279ee7713a81",
+        "at": "2026-11-05T18:28:22.526971+09:00",
+        "label": "C upper core open, narrow",
+        "core": "upper_half_open",
+        "ruler": "removed_over_1m",
+        "native_ports": {
+          "P1": "probe direct, no pad",
+          "P2": "jig, opposite external50ohm"
+        },
+        "fit": {
+          "frequency_MHz": 79.23852267428586,
+          "halfwidth_MHz": 1.1348432895749871,
+          "Q": 34.911658465179656,
+          "degree": 2,
+          "band_MHz": [
+            72,
+            86
+          ],
+          "max_complex_error": 0.006927119252463223,
+          "holdout_max_complex_error": 0.006927119252463223,
+          "holdout_S12_error_dB": 0.579513061530578,
+          "abs_residue": [
+            [
+              0.029519770170647035,
+              0.06801161938571944
+            ],
+            [
+              0.06731992566383305,
+              0.1530062288849796
+            ]
+          ],
+          "residue_rank_ratio": 0.0041203091851377705
+        },
+        "fit_limits": "Common pole + smooth polynomial is a descriptive fit; fitted center is not the magnitude maximum."
+      },
+      {
+        "file": "core_open_C_wide_Pm20_01.s2p",
+        "sha256": "aabfe90fa765f884b65c7c23aebbd820ade73db0fab407406d706f745a43979e",
+        "at": "2026-11-05T18:25:33.710105+09:00",
+        "label": "C upper core half open",
+        "core": "upper_half_open",
+        "ruler": "removed_over_1m",
+        "native_ports": {
+          "P1": "probe direct, no pad",
+          "P2": "jig, opposite external50ohm"
+        },
+        "fit": {
+          "frequency_MHz": 79.25326377835265,
+          "halfwidth_MHz": 1.1462255857440147,
+          "Q": 34.57140756760781,
+          "degree": 2,
+          "band_MHz": [
+            72,
+            86
+          ],
+          "max_complex_error": 0.0027584657621271655,
+          "holdout_max_complex_error": 0.002432766481043772,
+          "holdout_S12_error_dB": 0.29225907869739504,
+          "abs_residue": [
+            [
+              0.029502320327888954,
+              0.06845440501186832
+            ],
+            [
+              0.06718007999637882,
+              0.1540771494136865
+            ]
+          ],
+          "residue_rank_ratio": 0.004048224723925004
+        },
+        "fit_limits": "Common pole + smooth polynomial is a descriptive fit; fitted center is not the magnitude maximum.",
+        "apparent_loaded_probe_L_at_1MHz_uH": 3.1877564239210376,
+        "jig_to_probe_transfer_1MHz_dB": -34.40346357200224,
+        "low_frequency_limit": "Apparent1MHz inductance at matched-jig-loaded probe port; not a constant L at75MHz."
+      },
+      {
+        "file": "final_A3_IFBW200_narrow_01.s2p",
+        "sha256": "81d16ef7a52cd87d756c303efd99c459216c421dd11264d9cd16872267db8f7e",
+        "at": "2026-11-05T19:25:31.772510+09:00",
+        "label": "A3 IFBW200Hz instrument control",
+        "core": "aligned",
+        "ruler": "present",
+        "native_ports": {
+          "P1": "probe direct, no pad",
+          "P2": "jig, opposite external50ohm"
+        },
+        "fit": {
+          "frequency_MHz": 78.71612834046573,
+          "halfwidth_MHz": 1.018500623714576,
+          "Q": 38.6431419420147,
+          "degree": 2,
+          "band_MHz": [
+            72,
+            86
+          ],
+          "max_complex_error": 0.012580145408874742,
+          "holdout_max_complex_error": 0.012580145408874742,
+          "holdout_S12_error_dB": 0.5331854190843044,
+          "abs_residue": [
+            [
+              0.05269751063957568,
+              0.0952877416385848
+            ],
+            [
+              0.09472212419865426,
+              0.17056502217195812
+            ]
+          ],
+          "residue_rank_ratio": 0.004855678258835483
+        },
+        "fit_limits": "Common pole + smooth polynomial is a descriptive fit; fitted center is not the magnitude maximum."
+      },
+      {
+        "file": "final_A3_IFBW5000_dwell1ms_narrow_01.s2p",
+        "sha256": "061658623aa3eab6fbee1a5853bd45f4bfdc870ffd0a672325cd033b71538a9f",
+        "at": "2026-11-05T19:26:04.731488+09:00",
+        "label": "A3 IFBW5000Hz +1ms settling control",
+        "core": "aligned",
+        "ruler": "present",
+        "native_ports": {
+          "P1": "probe direct, no pad",
+          "P2": "jig, opposite external50ohm"
+        },
+        "fit": {
+          "frequency_MHz": 78.71725141927762,
+          "halfwidth_MHz": 1.0190122849048557,
+          "Q": 38.62428970943534,
+          "degree": 2,
+          "band_MHz": [
+            72,
+            86
+          ],
+          "max_complex_error": 0.012299163254394313,
+          "holdout_max_complex_error": 0.012299163254394313,
+          "holdout_S12_error_dB": 0.4154058918308934,
+          "abs_residue": [
+            [
+              0.05269881909806604,
+              0.09535213286126992
+            ],
+            [
+              0.09478107577958259,
+              0.17072435236887323
+            ]
+          ],
+          "residue_rank_ratio": 0.005217706213837527
+        },
+        "fit_limits": "Common pole + smooth polynomial is a descriptive fit; fitted center is not the magnitude maximum."
+      },
+      {
+        "file": "final_restored_A3_narrow_Pm20_01.s2p",
+        "sha256": "f850690fd2b43e124bcd50c7a5889f938e9507f2a7140cd778d0dd780e7bc9fd",
+        "at": "2026-11-05T18:36:08.829426+09:00",
+        "label": "A3 final narrow",
+        "core": "aligned",
+        "ruler": "present",
+        "native_ports": {
+          "P1": "probe direct, no pad",
+          "P2": "jig, opposite external50ohm"
+        },
+        "fit": {
+          "frequency_MHz": 78.74170752513604,
+          "halfwidth_MHz": 1.02810540466863,
+          "Q": 38.29456939316226,
+          "degree": 2,
+          "band_MHz": [
+            72,
+            86
+          ],
+          "max_complex_error": 0.008520080323760218,
+          "holdout_max_complex_error": 0.008520080323760218,
+          "holdout_S12_error_dB": 0.183668353758975,
+          "abs_residue": [
+            [
+              0.052513249789050774,
+              0.09521287278723808
+            ],
+            [
+              0.09444616532582169,
+              0.1704039732917277
+            ]
+          ],
+          "residue_rank_ratio": 0.005029476378998373
+        },
+        "fit_limits": "Common pole + smooth polynomial is a descriptive fit; fitted center is not the magnitude maximum."
+      },
+      {
+        "file": "final_restored_A3_wide_Pm20_01.s2p",
+        "sha256": "47ff8fb954c27247e3a39e17d7d8dcd640744be674919c76c334ea843f68c264",
+        "at": "2026-11-05T18:34:07.484063+09:00",
+        "label": "A3 final aligned core + ruler restored",
+        "core": "aligned",
+        "ruler": "present",
+        "native_ports": {
+          "P1": "probe direct, no pad",
+          "P2": "jig, opposite external50ohm"
+        },
+        "fit": {
+          "frequency_MHz": 78.64122502725446,
+          "halfwidth_MHz": 1.217669152396751,
+          "Q": 32.291704553927524,
+          "degree": 2,
+          "band_MHz": [
+            72,
+            86
+          ],
+          "max_complex_error": 0.003342392699013287,
+          "holdout_max_complex_error": 0.0026869717691160033,
+          "holdout_S12_error_dB": 0.16349681977698494,
+          "abs_residue": [
+            [
+              0.053627601388939544,
+              0.09742230178654845
+            ],
+            [
+              0.09589636431036483,
+              0.17356043389129155
+            ]
+          ],
+          "residue_rank_ratio": 0.0049342003604608215
+        },
+        "fit_limits": "Common pole + smooth polynomial is a descriptive fit; fitted center is not the magnitude maximum.",
+        "apparent_loaded_probe_L_at_1MHz_uH": 23.255909414487075,
+        "jig_to_probe_transfer_1MHz_dB": -15.32281611577539,
+        "low_frequency_limit": "Apparent1MHz inductance at matched-jig-loaded probe port; not a constant L at75MHz."
+      },
+      {
+        "file": "reverse_narrow_Pm20_01.s2p",
+        "sha256": "587cfbb6c3ebd2aeff2fbc92a52066a6085936eb97ed3ead99d9e5844d86c4f1",
+        "at": "2026-11-05T17:37:54.326252+09:00",
+        "label": "Initial closure, narrow sweep",
+        "core": "misaligned",
+        "ruler": "present",
+        "native_ports": {
+          "P1": "probe direct, no pad",
+          "P2": "jig, opposite external50ohm"
+        },
+        "fit": {
+          "frequency_MHz": 78.50132143525774,
+          "halfwidth_MHz": 1.1278108085157252,
+          "Q": 34.80252221494966,
+          "degree": 2,
+          "band_MHz": [
+            72,
+            86
+          ],
+          "max_complex_error": 0.005373286149609831,
+          "holdout_max_complex_error": 0.004879063131772283,
+          "holdout_S12_error_dB": 0.1582350046524568,
+          "abs_residue": [
+            [
+              0.04917593719681241,
+              0.09053665259126153
+            ],
+            [
+              0.09003921203864763,
+              0.1650951915979591
+            ]
+          ],
+          "residue_rank_ratio": 0.004855924785050118
+        },
+        "fit_limits": "Common pole + smooth polynomial is a descriptive fit; fitted center is not the magnitude maximum."
+      },
+      {
+        "file": "reverse_uncorrected_wide_Pm20_01.s2p",
+        "sha256": "f80d3e7c786a6e3edf0ea6c8d72ff624d5a2928f3d9f036666a9cf35ea3b62f9",
+        "at": "2026-11-05T17:37:32.124028+09:00",
+        "label": "Independent calibration-OFF sweep",
+        "core": "misaligned",
+        "ruler": "present",
+        "native_ports": {
+          "P1": "probe direct, no pad",
+          "P2": "jig, opposite external50ohm"
+        },
+        "fit": {
+          "frequency_MHz": 78.4809485447884,
+          "halfwidth_MHz": 1.141794906454962,
+          "Q": 34.36735796468719,
+          "degree": 2,
+          "band_MHz": [
+            72,
+            86
+          ],
+          "max_complex_error": 0.0051406697152163875,
+          "holdout_max_complex_error": 0.0051406697152163875,
+          "holdout_S12_error_dB": 0.08383545396488869,
+          "abs_residue": [
+            [
+              0.04371243934150181,
+              0.08734990994356327
+            ],
+            [
+              0.0912569695426203,
+              0.18657234071142734
+            ]
+          ],
+          "residue_rank_ratio": 0.006143615202427597
+        },
+        "fit_limits": "Common pole + smooth polynomial is a descriptive fit; fitted center is not the magnitude maximum.",
+        "apparent_loaded_probe_L_at_1MHz_uH": -3.785654089643867,
+        "jig_to_probe_transfer_1MHz_dB": -19.66506878971218,
+        "low_frequency_limit": "Apparent1MHz inductance at matched-jig-loaded probe port; not a constant L at75MHz."
+      },
+      {
+        "file": "reverse_wide_Pm20_01.s2p",
+        "sha256": "52323009545408c801708506f50d792a59b35d527a49486db06074cfcc93d8db",
+        "at": "2026-11-05T17:35:39.218636+09:00",
+        "label": "Initial closure, later reported misaligned",
+        "core": "misaligned",
+        "ruler": "present",
+        "native_ports": {
+          "P1": "probe direct, no pad",
+          "P2": "jig, opposite external50ohm"
+        },
+        "fit": {
+          "frequency_MHz": 78.49732199622284,
+          "halfwidth_MHz": 1.1314812392068219,
+          "Q": 34.68785839138179,
+          "degree": 2,
+          "band_MHz": [
+            72,
+            86
+          ],
+          "max_complex_error": 0.0043285640190155565,
+          "holdout_max_complex_error": 0.003751851896986648,
+          "holdout_S12_error_dB": 0.14857261410172531,
+          "abs_residue": [
+            [
+              0.049443502533093965,
+              0.09096815075771504
+            ],
+            [
+              0.09038023927937208,
+              0.16584147963293383
+            ]
+          ],
+          "residue_rank_ratio": 0.004860573986152283
+        },
+        "fit_limits": "Common pole + smooth polynomial is a descriptive fit; fitted center is not the magnitude maximum.",
+        "apparent_loaded_probe_L_at_1MHz_uH": 15.37494194682198,
+        "jig_to_probe_transfer_1MHz_dB": -16.276201037847265,
+        "low_frequency_limit": "Apparent1MHz inductance at matched-jig-loaded probe port; not a constant L at75MHz."
+      },
+      {
+        "file": "reverse_wide_Pm30_01.s2p",
+        "sha256": "196e0b5b57c2a7fa06eaa9b495d158046558489a1804cf07b413c790d410a2c3",
+        "at": "2026-11-05T17:36:37.065200+09:00",
+        "label": "Initial closure, -30dBm",
+        "core": "misaligned",
+        "ruler": "present",
+        "native_ports": {
+          "P1": "probe direct, no pad",
+          "P2": "jig, opposite external50ohm"
+        },
+        "fit": {
+          "frequency_MHz": 78.50553555299925,
+          "halfwidth_MHz": 1.1213490991881396,
+          "Q": 35.00494877546944,
+          "degree": 2,
+          "band_MHz": [
+            72,
+            86
+          ],
+          "max_complex_error": 0.0077867495029702955,
+          "holdout_max_complex_error": 0.003290897157826239,
+          "holdout_S12_error_dB": 0.11031173599575955,
+          "abs_residue": [
+            [
+              0.04895160133688238,
+              0.09046740227783272
+            ],
+            [
+              0.08975607472455974,
+              0.16460798351217526
+            ]
+          ],
+          "residue_rank_ratio": 0.007936490955198237
+        },
+        "fit_limits": "Common pole + smooth polynomial is a descriptive fit; fitted center is not the magnitude maximum.",
+        "apparent_loaded_probe_L_at_1MHz_uH": 15.37089505850192,
+        "jig_to_probe_transfer_1MHz_dB": -16.605576455559184,
+        "low_frequency_limit": "Apparent1MHz inductance at matched-jig-loaded probe port; not a constant L at75MHz."
+      },
+      {
+        "file": "ruler_removed_R1_narrow_Pm20_01.s2p",
+        "sha256": "9108f10f1c83fa7f2f4cd41077a23a0d8cdac6746b8ca1ccb3ce78346e95ceff",
+        "at": "2026-11-05T18:20:54.614420+09:00",
+        "label": "R1 narrow",
+        "core": "aligned",
+        "ruler": "removed_over_1m",
+        "native_ports": {
+          "P1": "probe direct, no pad",
+          "P2": "jig, opposite external50ohm"
+        },
+        "fit": {
+          "frequency_MHz": 78.35023787518544,
+          "halfwidth_MHz": 1.1430635684595227,
+          "Q": 34.27203877242629,
+          "degree": 2,
+          "band_MHz": [
+            72,
+            86
+          ],
+          "max_complex_error": 0.008147064666342062,
+          "holdout_max_complex_error": 0.008147064666342062,
+          "holdout_S12_error_dB": 0.20860979747121075,
+          "abs_residue": [
+            [
+              0.052240961304559144,
+              0.09371672411969856
+            ],
+            [
+              0.09314631535673741,
+              0.1663140746902129
+            ]
+          ],
+          "residue_rank_ratio": 0.005169741341169354
+        },
+        "fit_limits": "Common pole + smooth polynomial is a descriptive fit; fitted center is not the magnitude maximum."
+      },
+      {
+        "file": "ruler_removed_R1_wide_Pm20_01.s2p",
+        "sha256": "b3b0b05be42e55a60f6971004604e79cdd178e1712b52742628e9592964ed075",
+        "at": "2026-11-05T18:20:08.758677+09:00",
+        "label": "R1 ruler removed",
+        "core": "aligned",
+        "ruler": "removed_over_1m",
+        "native_ports": {
+          "P1": "probe direct, no pad",
+          "P2": "jig, opposite external50ohm"
+        },
+        "fit": {
+          "frequency_MHz": 78.35972201339425,
+          "halfwidth_MHz": 1.1528756886172375,
+          "Q": 33.98446284671816,
+          "degree": 2,
+          "band_MHz": [
+            72,
+            86
+          ],
+          "max_complex_error": 0.0035229528800341087,
+          "holdout_max_complex_error": 0.0035229528800341087,
+          "holdout_S12_error_dB": 0.18612614352505058,
+          "abs_residue": [
+            [
+              0.052231263635440735,
+              0.09356060689801633
+            ],
+            [
+              0.09296093852310067,
+              0.16607866784008715
+            ]
+          ],
+          "residue_rank_ratio": 0.004757997524275868
+        },
+        "fit_limits": "Common pole + smooth polynomial is a descriptive fit; fitted center is not the magnitude maximum.",
+        "apparent_loaded_probe_L_at_1MHz_uH": 23.448260265244322,
+        "jig_to_probe_transfer_1MHz_dB": -15.341382659845248,
+        "low_frequency_limit": "Apparent1MHz inductance at matched-jig-loaded probe port; not a constant L at75MHz."
+      }
+    ],
+    "no_separate_C2": "Both restoration replies arrived together; no closed-core/ruler-absent capture between C and A3."
+  },
+  "grid": {
+    "source_record": "reviews/complete_probe_20261105/equal_grid_controls_summary.json",
+    "source_sha256": "9f8b30a743b4447a9314c5658e61513fcfea0f9bed5e5e914fa12f9373ff9722",
+    "classification": "MEASURED_EQUAL_GRID_SWEEP_HISTORY_AND_DWELL_CONTROLS",
+    "rows": [
+      {
+        "name": "wide_start2_dwell0",
+        "sha256": "dbe988f1ceed7168d5f6ece2067e04a44d98d7cdff7171fa5fa34be53fb6b630",
+        "points": 1601,
+        "start_MHz": 2.0,
+        "dwell_s": 0.0,
+        "fit": {
+          "frequency_MHz": 78.72335301470231,
+          "halfwidth_MHz": 1.0214478206719868,
+          "Q": 38.53518085873053,
+          "degree": 2,
+          "band_MHz": [
+            72,
+            86
+          ],
+          "max_complex_error": 0.017098084990872467,
+          "holdout_max_complex_error": 0.017098084990872467,
+          "holdout_S12_error_dB": 0.6199178409033174,
+          "abs_residue": [
+            [
+              0.05276043156468806,
+              0.09536007971111747
+            ],
+            [
+              0.09480191454036975,
+              0.1706026968145088
+            ]
+          ],
+          "residue_rank_ratio": 0.005177687793418961
+        },
+        "minimum_transfer_dB_72_86MHz": -22.56613050664039
+      },
+      {
+        "name": "narrow_start68_dwell0",
+        "sha256": "bbdf67e5d31120c4152fe726a1dd8aebb4650d5b69029042735324144f3648b9",
+        "points": 401,
+        "start_MHz": 68.0,
+        "dwell_s": 0.0,
+        "fit": {
+          "frequency_MHz": 78.72045267063345,
+          "halfwidth_MHz": 1.0245866556785075,
+          "Q": 38.41571244088805,
+          "degree": 2,
+          "band_MHz": [
+            72,
+            86
+          ],
+          "max_complex_error": 0.009532053069379437,
+          "holdout_max_complex_error": 0.009528906047236996,
+          "holdout_S12_error_dB": 0.19382920581902446,
+          "abs_residue": [
+            [
+              0.05270109400270338,
+              0.09535775564193918
+            ],
+            [
+              0.09461682455482497,
+              0.17065072647685198
+            ]
+          ],
+          "residue_rank_ratio": 0.004961357024646124
+        },
+        "minimum_transfer_dB_72_86MHz": -22.437450614362
+      },
+      {
+        "name": "wide_start2_dwell1ms",
+        "sha256": "140cc76218e1e1254c1798ce8e8e360570f66872d90a49042ac0f5f2ba6e4ffc",
+        "points": 1601,
+        "start_MHz": 2.0,
+        "dwell_s": 0.001,
+        "fit": {
+          "frequency_MHz": 78.66982883776544,
+          "halfwidth_MHz": 1.0508936877700785,
+          "Q": 37.429965444314924,
+          "degree": 2,
+          "band_MHz": [
+            72,
+            86
+          ],
+          "max_complex_error": 0.013352793077671128,
+          "holdout_max_complex_error": 0.013352793077671128,
+          "holdout_S12_error_dB": 0.5850864239227073,
+          "abs_residue": [
+            [
+              0.053581487024024044,
+              0.0966681576974992
+            ],
+            [
+              0.09607345446914897,
+              0.17286873402781994
+            ]
+          ],
+          "residue_rank_ratio": 0.004790141023644113
+        },
+        "minimum_transfer_dB_72_86MHz": -22.49251815647197
+      },
+      {
+        "name": "narrow_start68_dwell1ms",
+        "sha256": "277b6bb8ae0bc788d3e47b2d00eac54521a8bc453660e610001341f293b6f0d8",
+        "points": 401,
+        "start_MHz": 68.0,
+        "dwell_s": 0.001,
+        "fit": {
+          "frequency_MHz": 78.703663213508,
+          "halfwidth_MHz": 1.0269944279941727,
+          "Q": 38.31747333197536,
+          "degree": 2,
+          "band_MHz": [
+            72,
+            86
+          ],
+          "max_complex_error": 0.012970813916239821,
+          "holdout_max_complex_error": 0.012970813916239821,
+          "holdout_S12_error_dB": 0.0593392815552375,
+          "abs_residue": [
+            [
+              0.05293474343309359,
+              0.0948353445662532
+            ],
+            [
+              0.09504436477032238,
+              0.1699982033376731
+            ]
+          ],
+          "residue_rank_ratio": 0.004945681334422436
+        },
+        "minimum_transfer_dB_72_86MHz": -22.415346570546145
+      }
+    ],
+    "pole_center_range_MHz": [
+      78.66982883776544,
+      78.72335301470231
+    ],
+    "Q_range": [
+      37.429965444314924,
+      38.53518085873053
+    ]
+  },
+  "SA": {
+    "source_record": "reviews/complete_probe_20261105/SA_crosscheck_summary.json",
+    "source_sha256": "3e6e4376abe2e2e870c1c421c58f1f28bb129d6ee389c3c27953563c05d78109",
+    "classification": "MEASURED_SA_AND_VNA_SAME_WIRING_CROSSCHECK",
+    "rows": [
+      {
+        "SA_source_port": 2,
+        "SA_receiver_port": 1,
+        "native_direction": "jig_to_probe",
+        "csv_sha256": "936f5e5d9b10e8205fc95e937137b5d59eecf0b58d07d006531833fab86af0d8",
+        "points": 1001,
+        "shape_RMS_difference_vs_corresponding_VNA_dB": 0.1736166800519226,
+        "shape_max_difference_dB": 0.8740641296315073,
+        "minimum_relative_dB": -6.231800000000007,
+        "minimum_MHz": 79.714,
+        "maximum_relative_dB": 1.0205999999999946,
+        "maximum_MHz": 77.67,
+        "74MHz_native_reference_dB": -35.637299999999996
+      },
+      {
+        "SA_source_port": 1,
+        "SA_receiver_port": 2,
+        "native_direction": "probe_to_jig",
+        "csv_sha256": "5fdac2078116fcd715cf47e2dd53ce4f51a40aed2cc976d60f000446c4f082ad",
+        "points": 1001,
+        "shape_RMS_difference_vs_corresponding_VNA_dB": 0.18573520165985005,
+        "shape_max_difference_dB": 1.067176385221173,
+        "minimum_relative_dB": -6.206214285714289,
+        "minimum_MHz": 79.784,
+        "maximum_relative_dB": 0.9452857142857098,
+        "maximum_MHz": 77.6,
+        "74MHz_native_reference_dB": -36.18138571428571
+      }
+    ],
+    "VNA_before_fit": {
+      "frequency_MHz": 78.72099212535724,
+      "halfwidth_MHz": 1.0278268095930028,
+      "Q": 38.294871952468846,
+      "degree": 2,
+      "band_MHz": [
+        72,
+        86
+      ],
+      "max_complex_error": 0.010098239155298127,
+      "holdout_max_complex_error": 0.010098239155298127,
+      "holdout_S12_error_dB": 0.2994172966661597,
+      "abs_residue": [
+        [
+          0.05279697924121722,
+          0.09555582747126842
+        ],
+        [
+          0.09491844162404794,
+          0.17100286898400335
+        ]
+      ],
+      "residue_rank_ratio": 0.004792637928087737
+    },
+    "VNA_after_fit": {
+      "frequency_MHz": 78.72132253143003,
+      "halfwidth_MHz": 1.0254256143698277,
+      "Q": 38.38470652003753,
+      "degree": 2,
+      "band_MHz": [
+        72,
+        86
+      ],
+      "max_complex_error": 0.01136645096550699,
+      "holdout_max_complex_error": 0.007750929765728025,
+      "holdout_S12_error_dB": 0.23763424626988602,
+      "abs_residue": [
+        [
+          0.05265506657037447,
+          0.0952059569296331
+        ],
+        [
+          0.09469607546511348,
+          0.1704110762071584
+        ]
+      ],
+      "residue_rank_ratio": 0.004831693590783036
+    },
+    "before_after_VNA_transfer_RMS_difference_dB": 0.048261546445556365,
+    "before_after_VNA_transfer_max_difference_dB": 0.3120333992517237,
+    "attempt_history": [
+      "FirstSAattempt timedout waitingOPC after active-mode averaging was changed whileSTOPPED; no SA source enabled. VNA restored/calbytesidentical.",
+      "Secondattempt stopped on case-sensitiveOverwrite guard before SA source enabled. VNA restored/calbytesidentical.",
+      "Thirdattempt captured both SA directions and fresh VNA before/after; all raw evidence retained."
+    ]
+  },
+  "model_limits": {
+    "source_record": "reviews/complete_probe_20261105/REVIEW_SUMMARY.json",
+    "source_sha256": "1d276a430b8aacf46b9e671d810b4528b03deb454e2e3583bbd7f47a43f0726f",
+    "classification": "EVIDENCE_SYNTHESIS_WITH_EXPLICIT_CANDIDATE_AND_MODEL_MISMATCH",
+    "measured_current_pole_MHz": 78.72132253143003,
+    "measured_current_Q": 38.38470652003753,
+    "identified_unique_physical_path": false,
+    "model_mismatch": "현재 정전기·회로 결합 모델은 약 88.6MHz, Q 약 507을 예측했다. 실측 약 78.7MHz, Q 약 38과 일치하지 않는다. 전파 지연 보정 모델은 88.73MHz, Q 135.6였다. 이는 표본 주파수에서 수동성·상호성 검사를 통과한 근사 모델이며 실물 전체 구조를 검증한 결과는 아니다.",
+    "why_original_simulation_could_miss": "Prior model ended at local ideal50ohm pad ports and omitted actual head/SMA/outercoaxes/instrumentcase/environment; those states were not in its domain.",
+    "ablation": {
+      "classification": "SIMULATED_CP_ADDITION_WITH_ASCII_DFT_CHECK_NOT_NARROW_MODE_EXCLUSION",
+      "cells": 2042244,
+      "band_MHz": [
+        60,
+        95
+      ],
+      "solver_ended_by_40ns_limit": true,
+      "requested_energy_end_criterion_dB": -60,
+      "reported_final_energy_dB": -47,
+      "limits": [
+        "3.430365pF added across50ohm burden; actualheadGND/SMA/outercoaxes/VNAcase/plasticenvironment absent.",
+        "40ns is much shorter than the measured~155ns amplitude-decay time. A missingnarrowpeak in this finite-window result does not prove it absent in the real assembly.",
+        "Native log states max.time/step limit before-60dB end criterion; finalenergyabout-47dB. Window comparisons bound the reportedband response, not a proof of full temporalconvergence.",
+        "Prior manufacturer-typical magnetic dispersion and nominal5Twire retained; current measuredhead material/geometry is not independently reconstructed.",
+        "CombinedRC port current includesC. Only V3/Uinc1 represents the physical burdenvoltage; do not interpret its Ufref as an independent50ohm wave.",
+        "C0 is a preserved historicalrun; nativegeometryXML differs only by the addedC. Both40ns windows still do not independently exclude an unmodeled highQmode."
+      ]
+    }
+  },
+  "scope": {
+    "source_record": "reviews/complete_probe_20261105/20261106_SCOPE_COMPARISON_REASSESSMENT.json",
+    "source_sha256": "e697f5a436e6d12496d663e5a6923162f4283a23e743aede41fa856bc603ea27",
+    "classification": "EVIDENCE_WEIGHT_REASSESSMENT_NO_NEW_RF",
+    "VNA_74p1_to75p75MHz_transfer_difference_dB": 3.6871994319362713,
+    "scope_74p1_to75p75MHz_voltage_ratio_dB": -0.032602148772937656,
+    "limits": [
+      "Scope test used selectedCW frequencies, not a fine continuous sweep.",
+      "Scope chain definitely included10dB pad; corresponding VNA pad state is not explicitly confirmed in this sibling metadata.",
+      "Both may nominally be50ohm receivers, but exterior return paths, parasitic coupling and actual reflection coefficients are not proven identical.",
+      "The comparison favors receiver-boundary dependence but does not identify the unique dominant inductance/capacitance or prove the VNA internal ground tie alone causes the feature."
+    ]
+  },
+  "wire": {
+    "source_record": "measurements/processed/20261106_gnd_bridge_test/summary.json",
+    "source_sha256": "2a74e8a566315afe4ef123334dc13a074316b9e7629038e4b9407d4f90668d7e",
+    "classification": "MEASURED_GROUND_BOUNDARY_COMPARISON_WITH_HISTORICAL_REFERENCE",
+    "native_transfer": "S12: P2 jig drive -> P1 probe receive",
+    "amplitude_dB_definition": "20 log10(abs(S12))",
+    "repeatability": [
+      {
+        "stage": "B_connected_01",
+        "band_MHz": [
+          68.0,
+          90.0
+        ],
+        "max_amplitude_difference_dB": 0.01743343905156133,
+        "rms_amplitude_difference_dB": 0.002666168916435049,
+        "max_difference_at_MHz": 77.075,
+        "median_absolute_difference_dB": 0.0018812395644948196,
+        "absolute_difference_99th_percentile_dB": 0.006773512476449799
+      },
+      {
+        "stage": "N_disconnected_01",
+        "band_MHz": [
+          68.0,
+          90.0
+        ],
+        "max_amplitude_difference_dB": 0.03396149638352628,
+        "rms_amplitude_difference_dB": 0.004429039285893955,
+        "max_difference_at_MHz": 68.22,
+        "median_absolute_difference_dB": 0.0021205475314516812,
+        "absolute_difference_99th_percentile_dB": 0.017390405111793423
+      },
+      {
+        "stage": "A_removed_01",
+        "band_MHz": [
+          68.0,
+          90.0
+        ],
+        "max_amplitude_difference_dB": 0.36660143797461636,
+        "rms_amplitude_difference_dB": 0.03451904344645395,
+        "max_difference_at_MHz": 78.05125,
+        "median_absolute_difference_dB": 0.005009120554101101,
+        "absolute_difference_99th_percentile_dB": 0.1747087098078452
+      }
+    ],
+    "wideband_local_extrema": [
+      {
+        "file": "A_removed_01_wide.s2p",
+        "detection_prominence_threshold_dB": 0.5,
+        "note": "Sampled magnitude extrema; absence does not exclude every mode.",
+        "maxima": [
+          {
+            "frequency_MHz": 76.86875,
+            "S12_dB": -15.553203768456749,
+            "prominence_dB": 1.130278828598426
+          },
+          {
+            "frequency_MHz": 92.54,
+            "S12_dB": -18.50996000763987,
+            "prominence_dB": 3.003605970557306
+          }
+        ],
+        "minima": [
+          {
+            "frequency_MHz": 65.799375,
+            "S12_dB": -16.683482597055175,
+            "prominence_dB": 1.130278828598426
+          },
+          {
+            "frequency_MHz": 79.231875,
+            "S12_dB": -21.983200971781343,
+            "prominence_dB": 3.4732409641414748
+          }
+        ]
+      },
+      {
+        "file": "B_connected_01_wide.s2p",
+        "detection_prominence_threshold_dB": 0.5,
+        "note": "Sampled magnitude extrema; absence does not exclude every mode.",
+        "maxima": [],
+        "minima": []
+      },
+      {
+        "file": "N_disconnected_01_wide.s2p",
+        "detection_prominence_threshold_dB": 0.5,
+        "note": "Sampled magnitude extrema; absence does not exclude every mode.",
+        "maxima": [
+          {
+            "frequency_MHz": 76.86875,
+            "S12_dB": -17.592553747416375,
+            "prominence_dB": 2.0139990235905714
+          }
+        ],
+        "minima": [
+          {
+            "frequency_MHz": 66.91875,
+            "S12_dB": -19.606552771006946,
+            "prominence_dB": 2.0139990235905714
+          }
+        ]
+      }
+    ],
+    "empirical_conclusion": {
+      "supported": [
+        "The added-wire configuration strongly affects the measured high-frequency response.",
+        "Connected wire: no sharp local magnitude extrema of >=0.5dB prominence detected1-200MHz.",
+        "One-end-connected nearby wire: sharp feature near67MHz.",
+        "Complete wire removal: sharp feature near79MHz returns.",
+        "Low-band1-10MHz transfer differs by <=0.021dB across these three conditions."
+      ],
+      "interpretation": "Both conductive connection and near-wire reactive loading/boundary effects must be considered; conductive GND bypass alone is not isolated as the only cause.",
+      "not_claimed": [
+        "Measured ZT or absolute CM current",
+        "Unique GND-to-GND capacitance source",
+        "Validated whole-as-built EM model",
+        "Proven continuous tracking of a single67->79MHz eigenmode"
+      ]
+    }
+  },
+  "route": {
+    "source_record": "measurements/processed/20261106_cable_layout_test/summary.json",
+    "source_sha256": "e2614e9092cf68338a7dc431e2a45bcf2c8453aa7c64dbc7c5c782f74b6dd607",
+    "classification": "MEASURED_CABLE_LAYOUT_INTERVENTION",
+    "native_transfer": "S12: P2 jig drive to P1 probe receive",
+    "spread_vs_restored": {
+      "full50_110MHz_max_amplitude_difference_dB": 4.083199900978673,
+      "full50_110MHz_rms_amplitude_difference_dB": 0.5989748143051499,
+      "focused72_86MHz_max_amplitude_difference_dB": 4.083199900978673,
+      "focused72_86MHz_rms_amplitude_difference_dB": 1.2345336151980062,
+      "spread": {
+        "fixed_comparison_band_MHz": [
+          72,
+          86
+        ],
+        "minimum_MHz_72_86": 78.125,
+        "minimum_S12_dB_72_86": -20.908737549919035,
+        "maximum_MHz_72_86": 75.3125,
+        "peak_to_trough_dB_72_86": 4.99988246277961,
+        "sampled_minima_prominence_at_least_0p5dB": [
+          {
+            "frequency_MHz": 62.0,
+            "S12_dB": -17.71122035421155,
+            "prominence_dB": 1.3507634306222691
+          },
+          {
+            "frequency_MHz": 78.125,
+            "S12_dB": -20.908737549919035,
+            "prominence_dB": 2.414058371178932
+          }
+        ],
+        "dominant_55_105MHz_mode_diagnostic": {
+          "frequency_MHz": 76.898266152337,
+          "halfwidth_MHz": 1.4003641761493204,
+          "Q": 27.456524332045383,
+          "degree": 2,
+          "band_MHz": [
+            70.125,
+            84.125
+          ],
+          "max_complex_error": 0.0036740795746686107,
+          "holdout_max_complex_error": 0.0036740795746686107,
+          "holdout_S12_error_dB": 0.08732709830911989,
+          "abs_residue": [
+            [
+              0.052334619078684703,
+              0.09694964913123229
+            ],
+            [
+              0.09627455896159337,
+              0.177852619356488
+            ]
+          ],
+          "residue_rank_ratio": 0.0044376953537415,
+          "classification": "CALCULATED_LOCAL_SINGLE_POLE_DIAGNOSTIC_NOT_PATH_IDENTIFICATION",
+          "interior_to_fit_bounds": true
+        }
+      },
+      "restored": {
+        "fixed_comparison_band_MHz": [
+          72,
+          86
+        ],
+        "minimum_MHz_72_86": 79.2125,
+        "minimum_S12_dB_72_86": -21.57276732074834,
+        "maximum_MHz_72_86": 76.7375,
+        "peak_to_trough_dB_72_86": 5.861953552224131,
+        "sampled_minima_prominence_at_least_0p5dB": [
+          {
+            "frequency_MHz": 62.15,
+            "S12_dB": -16.834875872308476,
+            "prominence_dB": 0.9326536206357865
+          },
+          {
+            "frequency_MHz": 79.2125,
+            "S12_dB": -21.57276732074834,
+            "prominence_dB": 3.0536417534279323
+          }
+        ],
+        "dominant_55_105MHz_mode_diagnostic": {
+          "frequency_MHz": 78.07047357616143,
+          "halfwidth_MHz": 1.197466899662815,
+          "Q": 32.598176032316495,
+          "degree": 2,
+          "band_MHz": [
+            71.2125,
+            85.2125
+          ],
+          "max_complex_error": 0.00774728746516222,
+          "holdout_max_complex_error": 0.00774728746516222,
+          "holdout_S12_error_dB": 0.11160397361239635,
+          "abs_residue": [
+            [
+              0.052389084024239724,
+              0.09527877715168703
+            ],
+            [
+              0.09462252536758668,
+              0.1713316168598997
+            ]
+          ],
+          "residue_rank_ratio": 0.0047684586475723574,
+          "classification": "CALCULATED_LOCAL_SINGLE_POLE_DIAGNOSTIC_NOT_PATH_IDENTIFICATION",
+          "interior_to_fit_bounds": true
+        }
+      },
+      "spread_minus_restored_notch_MHz_72_86": -1.0875000000000057,
+      "spread_minus_restored_peak_to_trough_dB_72_86": -0.8620710894445214,
+      "spread_minus_restored_pole_MHz": -1.1722074238244318
+    }
+  },
+  "passive_load": {
+    "source_record": "reviews/complete_probe_20261105/20261106_PASSIVE_RECEIVER_BOUND.json",
+    "source_sha256": "504270db6bae4e81d039cc68e93df41d17e63369044d1e0393fe0a7d574643f3",
+    "classification": "FIXED_TWO_PORT_PASSIVE_RECEIVER_LOAD_ONLY_HYPOTHESIS_TEST",
+    "formula": "r_jig = S22 + S21*S12*Gamma/(1-S11*Gamma), |Gamma|<=1",
+    "controls": [
+      {
+        "base": "A_removed_01_narrow_01",
+        "unit_circle_image_error": 1.1657341758564144e-15,
+        "independent_Y_Schur_error": 1.6653345369377348e-16,
+        "inverse_Gamma_recovery_error": 5.497566137053743e-15
+      },
+      {
+        "base": "A_removed_01_narrow_02",
+        "unit_circle_image_error": 1.304512053934559e-15,
+        "independent_Y_Schur_error": 2.5133742693021536e-16,
+        "inverse_Gamma_recovery_error": 6.0044490637300816e-15
+      }
+    ],
+    "limits": [
+      "This is a conditional electrical-network exclusion using retained provisional calibrated S parameters.",
+      "Traceable calibration/systematic uncertainty is not independently bounded here.",
+      "Fixed input reference, jig port and two-port geometry are assumptions of the tested alternative.",
+      "Rejecting load-only equivalence does not uniquely localize the stored electric/magnetic energy or identify a particular capacitance.",
+      "Hypothetical added complex-error allowances are sensitivity checks, not measured confidence intervals."
+    ],
+    "assessment": {
+      "all_changed_cases_exceed_passive_disk": true,
+      "repeat_null_comparisons_inside_disk": true,
+      "meaning": "Within the retained S-parameter representation, changed head receiver impedance alone cannot reproduce the observed jig reflection. The electrical boundary/network itself changes.",
+      "not_claimed": "This does not prove the VNA internal ground tie alone is the unique resonator or establish traceable calibration uncertainty."
+    },
+    "comparisons": [
+      {
+        "base": "A_removed_01_narrow_01",
+        "target": "B_connected_01_narrow_01",
+        "band_MHz": [
+          72,
+          86
+        ],
+        "maximum_complex_distance_outside_passive_disk": 0.04138092651036829,
+        "maximum_at_MHz": 78.6425,
+        "outside_fraction": 0.34151128557409227
+      },
+      {
+        "base": "A_removed_01_narrow_01",
+        "target": "B_connected_01_narrow_02",
+        "band_MHz": [
+          72,
+          86
+        ],
+        "maximum_complex_distance_outside_passive_disk": 0.041089800205281676,
+        "maximum_at_MHz": 78.6425,
+        "outside_fraction": 0.338567222767419
+      },
+      {
+        "base": "A_removed_01_narrow_01",
+        "target": "N_disconnected_01_narrow_01",
+        "band_MHz": [
+          72,
+          86
+        ],
+        "maximum_complex_distance_outside_passive_disk": 0.038851220497583175,
+        "maximum_at_MHz": 78.5875,
+        "outside_fraction": 0.4023552502453386
+      },
+      {
+        "base": "A_removed_01_narrow_01",
+        "target": "N_disconnected_01_narrow_02",
+        "band_MHz": [
+          72,
+          86
+        ],
+        "maximum_complex_distance_outside_passive_disk": 0.03870551192186962,
+        "maximum_at_MHz": 78.5875,
+        "outside_fraction": 0.39646712463199213
+      },
+      {
+        "base": "A_removed_01_narrow_01",
+        "target": "A_removed_01_narrow_02",
+        "band_MHz": [
+          72,
+          86
+        ],
+        "maximum_complex_distance_outside_passive_disk": -0.0019102827121985043,
+        "maximum_at_MHz": 79.12375,
+        "outside_fraction": 0.0
+      },
+      {
+        "base": "A_removed_01_narrow_02",
+        "target": "B_connected_01_narrow_01",
+        "band_MHz": [
+          72,
+          86
+        ],
+        "maximum_complex_distance_outside_passive_disk": 0.04184485660964772,
+        "maximum_at_MHz": 78.615,
+        "outside_fraction": 0.3434739941118744
+      },
+      {
+        "base": "A_removed_01_narrow_02",
+        "target": "B_connected_01_narrow_02",
+        "band_MHz": [
+          72,
+          86
+        ],
+        "maximum_complex_distance_outside_passive_disk": 0.041678115485560774,
+        "maximum_at_MHz": 78.615,
+        "outside_fraction": 0.34249263984298334
+      },
+      {
+        "base": "A_removed_01_narrow_02",
+        "target": "N_disconnected_01_narrow_01",
+        "band_MHz": [
+          72,
+          86
+        ],
+        "maximum_complex_distance_outside_passive_disk": 0.03944634651357169,
+        "maximum_at_MHz": 78.615,
+        "outside_fraction": 0.4052993130520118
+      },
+      {
+        "base": "A_removed_01_narrow_02",
+        "target": "N_disconnected_01_narrow_02",
+        "band_MHz": [
+          72,
+          86
+        ],
+        "maximum_complex_distance_outside_passive_disk": 0.03923055381333168,
+        "maximum_at_MHz": 78.615,
+        "outside_fraction": 0.4013738959764475
+      },
+      {
+        "base": "A_removed_01_narrow_02",
+        "target": "A_removed_01_narrow_01",
+        "band_MHz": [
+          72,
+          86
+        ],
+        "maximum_complex_distance_outside_passive_disk": -0.0023951457433297497,
+        "maximum_at_MHz": 79.04125,
+        "outside_fraction": 0.0
+      }
+    ]
+  },
+  "diagnosis": {
+    "source_record": "reviews/complete_probe_20261105/FINAL_CAUSAL_DIAGNOSIS_20261106.json",
+    "source_sha256": "71e09540c9cea2a70ba6b503d7509c90a7f061060f000b14cc2188b540aed406",
+    "classification": "ENGINEERING_CAUSAL_DIAGNOSIS_WITH_COMPONENT_IDENTIFICATION_LIMITS",
+    "diagnosis_ko": "약75~79MHz 굴곡은 프로브·지그만의 수신기 독립 고유응답으로 취급할 수 없으며, VNA·동축 외피의 RF 귀환경로와 주변 기생결합이 함께 관여하는 측정계 결합 공진으로 진단한다.",
+    "conclusion_level": "Receiver/ground-boundary-dependent measurement-system resonance is identified at engineering diagnosis level; a unique microscopic resonator and exact L/C are not identified.",
+    "evidence_summary": [
+      "Head locally50ohm-terminated jig-through control lacks the pronounced74-76MHz transfer feature of the remote VNA receiver configuration. Different observed ports/reference conditions are retained as a limit.",
+      "Selected-frequency scope receiver substitution lacks the corresponding3.69dB rise; confirmed10dB pad and exterior boundary differences prevent assigning that comparison to the VNA ground tie alone.",
+      "Ground wire connected suppresses the sharp response; one-end near-wire gives a67MHz feature; complete wire removal returns79MHz.",
+      "LargeU and approximate parallel return move the magnitude minimum by about1.1MHz. A_before physical state was unconfirmed and excluded as pre-change proof.",
+      "In retained calibrated two-port data, an arbitrary passive receiver load alone cannot reproduce the changed jig reflection; independent Y-domain and circle controls pass."
+    ],
+    "qualified_numerical_scope": {
+      "passive_disk_control_max_error": 6.0044490637300816e-15,
+      "new_geometry_length_cases": 6,
+      "length_case_first_mode_ratios": [
+        {
+          "mesh_mm": 8,
+          "lengths_jig_probe_m": [
+            0.46,
+            0.46
+          ],
+          "ratio": 1.0
+        },
+        {
+          "mesh_mm": 8,
+          "lengths_jig_probe_m": [
+            0.46,
+            0.92
+          ],
+          "ratio": 0.732382671049926
+        },
+        {
+          "mesh_mm": 8,
+          "lengths_jig_probe_m": [
+            0.92,
+            0.46
+          ],
+          "ratio": 0.7100588324349617
+        },
+        {
+          "mesh_mm": 6,
+          "lengths_jig_probe_m": [
+            0.46,
+            0.46
+          ],
+          "ratio": 1.0
+        },
+        {
+          "mesh_mm": 6,
+          "lengths_jig_probe_m": [
+            0.46,
+            0.92
+          ],
+          "ratio": 0.7286602749605013
+        },
+        {
+          "mesh_mm": 6,
+          "lengths_jig_probe_m": [
+            0.92,
+            0.46
+          ],
+          "ratio": 0.7105276547207687
+        }
+      ],
+      "numeric_after_extension_prediction_validated": false
+    },
+    "remaining_limits": [
+      "Retained calibration is provisional; independently bounded metrological uncertainty was not established.",
+      "Exact wire routing, cable outer diameter, chassis/USB/earth boundary and material permittivity are not all measured.",
+      "The particular capacitance/inductance and dominant spatial energy distribution remain unidentified.",
+      "The models support an exterior-return mechanism but do not reproduce the measured baseline frequency/Q; conditional length results are not certified after-extension predictions."
+    ]
+  }
+}

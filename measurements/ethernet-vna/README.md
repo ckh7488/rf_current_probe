@@ -3,6 +3,8 @@
 최종 보드 한 장의 네 연결을, 2026-11-17에 저장한 사전 예측과 비교합니다.
 [예측 모델·설정·원시 파형](../../selected-evidence/ethernet-vna-prediction-v1/README.md) · [ATLAS의 모델과 결과](https://ckh7488.github.io/showcase/reports/ethernet-vna-fixture/)
 
+[10월 22일 두 장의 지그와 랜선 실측](../bench-2026/ethernet/README.md)은 연결 조건이 다릅니다. 아래 네 결선은 한 장에서 새로 측정합니다.
+
 ## 측정 PC 준비
 
 비교 도구는 Windows · Python 3.12.6 환경에서 확인했습니다.

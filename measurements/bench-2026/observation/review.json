@@ -1,0 +1,263 @@
+{
+  "sensor": {
+    "source_record": "measurements/processed/20261030_sensor_off_vs_on_reviewed/summary.json",
+    "source_sha256": "cfdf54f8345a3d9eac108afdcecc7451202444f2cbc8e43a341c89f071add6d3",
+    "data_kind": "CALCULATED_COMPARISON_OF_MEASURED_PASSIVE_VOLTAGES",
+    "baseline_label": "Cable installed, sensor OFF",
+    "comparison_label": "Cable installed, sensor ON",
+    "same_vertical_range_v_per_div": 0.005,
+    "groups": [
+      {
+        "rms_1to150MHz_mV_from_mean_PSD": 0.08734906050130377,
+        "rms_1to3MHz_mV_from_mean_PSD": 0.039516285605662484,
+        "individual_1to150MHz_mV_range": [
+          0.08648603438202376,
+          0.08862839606640047
+        ]
+      },
+      {
+        "rms_1to150MHz_mV_from_mean_PSD": 0.8212509569690203,
+        "rms_1to3MHz_mV_from_mean_PSD": 0.6802445944265249,
+        "individual_1to150MHz_mV_range": [
+          0.7862497433732029,
+          0.848125370770842
+        ]
+      }
+    ],
+    "comparison_over_baseline_band_rms_dB": 19.464353008445915,
+    "noise_power_subtraction_performed": false,
+    "absolute_current_validated": false
+  },
+  "motor": {
+    "source_record": "measurements/processed/20261030_motor_rotating_vs_stopped/summary.json",
+    "source_sha256": "71bf1b332317570678599cf0c41a2bd38b330041a6dbd70eb9448c7e4e97aa2b",
+    "data_kind": "CALCULATED_COMPARISON_OF_MEASURED_PASSIVE_VOLTAGES",
+    "baseline_label": "Motor rotating about36RPM, LiDAR streaming",
+    "comparison_label": "Motor stopped, LiDAR still streaming",
+    "same_vertical_range_v_per_div": 0.005,
+    "groups": [
+      {
+        "rms_1to150MHz_mV_from_mean_PSD": 0.9953604155036253,
+        "rms_1to3MHz_mV_from_mean_PSD": 0.8401090265842129,
+        "individual_1to150MHz_mV_range": [
+          0.9502036308560133,
+          1.0320196285120946
+        ]
+      },
+      {
+        "rms_1to150MHz_mV_from_mean_PSD": 0.5078550616846278,
+        "rms_1to3MHz_mV_from_mean_PSD": 0.3259533544520283,
+        "individual_1to150MHz_mV_range": [
+          0.4813666640367466,
+          0.5550277945291462
+        ]
+      }
+    ],
+    "comparison_over_baseline_band_rms_dB": -5.844811599186136,
+    "noise_power_subtraction_performed": false,
+    "absolute_current_validated": false
+  },
+  "burst_intervals": {
+    "source_record": "measurements/processed/20261030_harness_waveform_features/interpretation.json",
+    "source_sha256": "fb90d7338ca3db89a92f06858ce3fffc2183cf20edf3f0c22ce5b3768145cc0b",
+    "new_record_length_samples": 1000000,
+    "new_record_duration_us": 400,
+    "new_comparison_records": 3,
+    "total_observed_waveform_time_ms": 1.2,
+    "burst_interval_median_us_per_record": [
+      15.349999999999994,
+      16.100000000000012,
+      15.824999999999992
+    ],
+    "continuous_coverage": false,
+    "absolute_current_validated": false
+  },
+  "20261030_112322": {
+    "source_record": "measurements/processed/20261030_event_112322_context/interpretation.json",
+    "source_sha256": "1a8f3c8795f0b206aa1cdeaac06a4d991f5577ec818bcecf9eca9575f45574ae",
+    "event_kst": "2026-10-30T11:23:22.660101+09:00",
+    "expected_packets": 60,
+    "observed_packets": 55,
+    "independent_decoders_agree": true,
+    "host_gap_s": 0.10715055465698242,
+    "lidar_measurement_clock_delta_s": 0.001555838,
+    "full_capture_incomplete_frames": 1,
+    "diagnostic_crc_bad": 0,
+    "diagnostic_sequence_gaps": 0,
+    "diagnostic_boot_changes": 0
+  },
+  "20261030_185206": {
+    "source_record": "measurements/processed/20261030_RF_event_185206_review/summary.json",
+    "source_sha256": "d2315f159fafb8fcdfed272baef80a8f858efc5de182ca5a656e61129382f5fc",
+    "possible_clipping": false,
+    "forced_trigger_used": false,
+    "raw_manifest_verified": true,
+    "packets_redecoded_in_this_review": false
+  },
+  "20261030_end": {
+    "source_record": "measurements/processed/20261030_experiment_shutdown_205639/summary.json",
+    "source_sha256": "a02a10185af0465e8617a248a95090c28645c20c7674b867d6fa27ff47e5b12b",
+    "at": "2026-10-30T21:02:12.010195+09:00",
+    "first_verified_rotation_at": "2026-10-30T11:12:56.264+09:00",
+    "last_healthy_heartbeat_at": "2026-10-30T20:55:42.5801572+09:00",
+    "sustained_disconnection_before_user_requested_end_observed": false,
+    "known_incomplete_frames": 1,
+    "known_missing_packets": 5,
+    "diagnostic_crc_bad": 0,
+    "diagnostic_sequence_gaps": 0,
+    "diagnostic_boot_changes": 0,
+    "continuous_full_raw_or_continuous_RF_coverage_claimed": false
+  },
+  "20261103_end": {
+    "source_record": "measurements/processed/20261103_experiment_shutdown_212711/summary.json",
+    "source_sha256": "1dab71369fbbab08fc85eaafb0edb0e1699e0f0723971baa27d036a9b357e61f",
+    "at": "2026-11-03T21:29:08.281385+09:00",
+    "receiver_error_counters": {
+      "incomplete_frames": 0,
+      "unobserved_expected_packet_starts": 0,
+      "diagnostic_crc_bad": 0,
+      "diagnostic_sequence_gaps": 0,
+      "diagnostic_boot_changes": 0
+    },
+    "last_captured_packet_at_kst": "2026-11-03T21:27:07.173954+09:00",
+    "recording_coverage_finding": {
+      "finding_id": "STORAGE_GUARD_BLOCKED_ROLLOVER_UNANNOUNCED_20261103",
+      "scope_batch_finished_at": "2026-11-03T20:04:42.514122+09:00",
+      "host_batch_finished_at": "2026-11-03T20:04:53.882286+09:00",
+      "supervisor_blocked_at": "2026-11-03T20:05:49.720261+09:00",
+      "reason": "STORAGE_REVIEW_REQUIRED:less than30GiB free",
+      "RF_PC_recorders_not_continued_after_first4h_batch": true,
+      "raw_receiver_continued_until_explicit_end": true,
+      "not_a_sensor_failure": "These are recorder/storage limits",
+      "operator_was_not_proactively_notified": true,
+      "full_evening_RF_PC_coverage_claimed": false
+    }
+  },
+  "20261104_end": {
+    "source_record": "measurements/processed/20261104_final_review/summary.json",
+    "source_sha256": "916bd050657383eaa1001f3af43cff9b4bb15e871ba76f5607253ae1c761f018",
+    "at": "2026-11-04T18:32:11.123186+09:00",
+    "receive_observation_minutes": 94.17435523668925,
+    "receiver_error_counters": {
+      "incomplete_frames": 0,
+      "unobserved_expected_packet_starts": 0,
+      "diagnostic_crc_bad": 0,
+      "diagnostic_sequence_gaps": 0,
+      "diagnostic_boot_changes": 0
+    },
+    "natural_rf_waveform_count": 51,
+    "requested_rf_waveform_count": 1,
+    "limits": [
+      "Live bounded decoder observations cover the run; raw512MiB ring was not retained for the full run.",
+      "RF records are sparse selected40us waveforms, not continuous RF or a hardware synchronized packet clock.",
+      "PC sample handoff gap30.248098s is documented; actual ETL event gap was not measured.",
+      "This run did not reproduce a sustained communication failure; it does not establish an8hour failure cause."
+    ]
+  },
+  "20261105_end": {
+    "source_record": "measurements/processed/20261105_final_review/summary.json",
+    "source_sha256": "a76aba2fb29f0c01fe30dde511263063578a3aa5419b4112167ea28b8a148a9d",
+    "at": "2026-11-05T13:54:19.741702+09:00",
+    "receive_observation_minutes": 304.18830048243206,
+    "receiver_error_counters": {
+      "incomplete_frames": 0,
+      "unobserved_expected_packet_starts": 0,
+      "diagnostic_crc_bad": 0,
+      "diagnostic_sequence_gaps": 0,
+      "diagnostic_boot_changes": 0
+    },
+    "natural_rf_waveform_count": 1055,
+    "requested_rf_waveform_count": 4,
+    "limits": [
+      "Live bounded decoding is not full-run raw PCAP retention.",
+      "Audited normal packet/ETL copies were intentionally pruned; their originals cannot be reverified.",
+      "RF records are selected 40us waveforms, not continuous or packet-clock synchronized RF.",
+      "PC sample gaps are not measurements of actual ETL event gaps.",
+      "No packet/RF coincidence alone establishes a failure cause."
+    ]
+  },
+  "20261105_0955": {
+    "source_record": "measurements/processed/20261105_0955_candidate_review/summary.json",
+    "source_sha256": "d98ae2f7bb62ea81ea1bf6e9a298b847a66179cb1a2938eabe02270bfbeea0ee",
+    "classification": "OBSERVER_SILENCE_CANDIDATE_WITH_CONTINUOUS_RETAINED_CAPTURE",
+    "complete_frames": 1435,
+    "receiver_errors": {
+      "incomplete_frames": 0,
+      "unobserved_expected_packet_starts": 0,
+      "diagnostic_crc_bad": 0,
+      "diagnostic_sequence_gaps": 0,
+      "diagnostic_boot_changes": 0
+    },
+    "host_s": 0.07290196418762207,
+    "device_s": 0.001556792,
+    "mid_continuity": true
+  },
+  "20261105_1226": {
+    "source_record": "measurements/processed/20261105_RF_request_missing_1226_review/summary.json",
+    "source_sha256": "c220d500973c22f9912e4e6d806abf6f332c6bc353fd1e2615c4117bfd30c83f",
+    "severity": "EVIDENCE_COLLECTION_LIMIT_NOT_SENSOR_OUTAGE",
+    "primary_rf_status": "NO_TRIGGER_WITHIN_ARMED_WINDOW",
+    "primary_waveform_saved": false,
+    "missing_primary_curve_confirmed": true,
+    "trigger_state_before_force": "SAVE",
+    "complete_frames": 641,
+    "receiver_errors": {
+      "incomplete_frames": 0,
+      "unobserved_expected_packet_starts": 0,
+      "diagnostic_crc_bad": 0,
+      "diagnostic_sequence_gaps": 0,
+      "diagnostic_boot_changes": 0
+    },
+    "max_host_gap_s": 0.08731985092163086,
+    "device_advance_at_gap_s": 0.001562749,
+    "readiness_replay_tests": 4,
+    "existing_correlation_tests": 5,
+    "live_force_after_repair_exercised": false
+  },
+  "historical_estimates": {
+    "source_record": "measurements/processed/20261103_probe_only_cm_severity/summary.json",
+    "source_sha256": "2681249d1c5475d8758861b37cfa4dceafd6063238c793b5da8a5fde49bdcaaf",
+    "data_kind": "CALCULATED_CONDITIONAL_ENGINEERING_CURRENT_SCALE_ESTIMATE_FROM_MEASURED_DATA",
+    "absolute_current_validated": false,
+    "model_A": "Whitepaper 11.6: abs(50*S21_transfer/S21_loaded_through), Gamma_L=0,K=1; nominal 10dB voltage attenuation; unity scope gain; magnitude only",
+    "model_B": "Measured fixture CW scope voltage / nominal -20dBm 50ohm current corrected by measured loaded-through amplitude, K=1; sparse log-frequency magnitude interpolation",
+    "models_not_independent_validations": true,
+    "band_1_to_3_MHz": [
+      {
+        "case": "ordinary_rotating",
+        "name": "baseline_01",
+        "display_mVrms": 0.9046026207384705,
+        "estimated_mArms_model_A": 0.3239439015292766,
+        "estimated_mArms_model_B": 0.3968780905065924
+      },
+      {
+        "case": "ordinary_rotating",
+        "name": "baseline_02",
+        "display_mVrms": 0.8208932807351649,
+        "estimated_mArms_model_A": 0.29400261404753775,
+        "estimated_mArms_model_B": 0.3601881925562416
+      },
+      {
+        "case": "ordinary_rotating",
+        "name": "baseline_03",
+        "display_mVrms": 0.8657426790274376,
+        "estimated_mArms_model_A": 0.3102237260740658,
+        "estimated_mArms_model_B": 0.380416699072009
+      },
+      {
+        "case": "selected_high_RMS_185206",
+        "name": "event",
+        "display_mVrms": 18.788386691544858,
+        "estimated_mArms_model_A": 6.708870665503021,
+        "estimated_mArms_model_B": 8.185717706838208
+      },
+      {
+        "case": "selected_high_peak_181244",
+        "name": "event",
+        "display_mVrms": 0.7898575351294913,
+        "estimated_mArms_model_A": 0.28300728574720063,
+        "estimated_mArms_model_B": 0.34665451411641834
+      }
+    ]
+  }
+}

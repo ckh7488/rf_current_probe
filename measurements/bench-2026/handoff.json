@@ -1,0 +1,110 @@
+{
+  "scope": "RFCP A04 SMA R2 / A03 SMA R2 and separate B-RJ2 two-board tests",
+  "published_kst": "2026-12-15",
+  "recorded_kst": [
+    "2026-10-22",
+    "2026-11-06"
+  ],
+  "read_first": "README.md",
+  "trace_index": "sweeps.csv",
+  "review_extracts": "reviews.json",
+  "observations": "observation/review.json",
+  "waveform_index": "scope/waveforms.csv",
+  "checksum_list": "SHA256SUMS",
+  "verify_from_repository_root": "python -B measurements/bench-2026/verify.py",
+  "status": "MEASURED_RELATIVE_ONLY",
+  "evidence": {
+    "probe_touchstone": 74,
+    "ethernet_two_board_touchstone": 13,
+    "standards_and_checks_touchstone": 9,
+    "sa_tracking_csv": 2,
+    "cw_waveforms": 24,
+    "harness_waveforms": 5
+  },
+  "instruments": {
+    "vna": "LibreVNA, 1 Rev.B, FW and GUI 1.6.5",
+    "scope": "Tektronix MSO4054, FW v2.68"
+  },
+  "physical": {
+    "head_id": null,
+    "fixture_id": null,
+    "connector_pair_actual": null,
+    "turns_reported_in_november": 5,
+    "october_session_turns_field": null,
+    "clamp": "HOLD",
+    "dmm_report": "probe/20261028_164117_probe/dmm.csv",
+    "last_reported_pad_pair_ohm": 2.1,
+    "dmm_stability_verified": null
+  },
+  "anchors": {
+    "empty_through": {
+      "file": "probe/20261028_164117_probe/fixture_through_empty.s2p",
+      "read": "S21"
+    },
+    "loaded_through": {
+      "file": "probe/20261028_164117_probe/fixture_through_head_loaded.s2p",
+      "read": "S21"
+    },
+    "initial_transfer": {
+      "file": "probe/20261028_164117_probe/probe_transfer_Lm20.s2p",
+      "read": "S21"
+    },
+    "scope_comparison_reference": {
+      "file": "probe/20261028_164117_probe/probe_transfer_positionmatch_repeat04_final_static01.s2p",
+      "read": "S21"
+    },
+    "closed_head": {
+      "file": "probe/20261105_141714_port1_refresh/verification_samples/closed_probe_1-200MHz_Pm20_01.s1p",
+      "read": "S11"
+    },
+    "ground_wire_removed": {
+      "file": "probe/20261106_gnd_bridge_test/A_removed_01_narrow_01.s2p",
+      "read": "S12"
+    },
+    "ground_wire_connected": {
+      "file": "probe/20261106_gnd_bridge_test/B_connected_01_narrow_01.s2p",
+      "read": "S12"
+    },
+    "ground_wire_near": {
+      "file": "probe/20261106_gnd_bridge_test/N_disconnected_01_wide.s2p",
+      "read": "S12"
+    },
+    "ethernet_after_resolder": {
+      "file": "ethernet/BRJ2_20261022_D_04.s2p",
+      "read": "S21"
+    }
+  },
+  "interpretation": {
+    "probe_input_peak_MHz": 24.13375,
+    "transfer_feature_MHz": [
+      75,
+      79
+    ],
+    "diagnosis": "Receiver and RF return boundary dependent response of the connected measurement system. Exact physical path unresolved.",
+    "first_five_cycle_span_dB": 3.563213,
+    "matched_four_cycle_span_dB": 0.1104,
+    "actual_chain": "5 turns, closed core, nominal 10 dB pad, coax and SMA-BNC, MSO4054 CH1 single 50 ohm input",
+    "october_through_transfer": "P1 to jig, P2 reads through or head. R04 and R05 have different loads.",
+    "november_two_port_transfer": "P2 drives jig, P1 receives from head. Port swap does not establish a physical jig reversal."
+  },
+  "limitations": {
+    "calibration_provisional": true,
+    "verified_working_load_gamma": null,
+    "verified_loaded_core_to_output_current_ratio": null,
+    "absolute_ZT_validated": false,
+    "absolute_current_validated": false,
+    "absolute_valid_frequency_bands_hz": [],
+    "apply_vna_ripple_to_scope": false,
+    "physical_forward_reverse_pair_verified": false,
+    "continuous_rf_capture": false,
+    "rf_and_packets_hardware_synchronized": false,
+    "sustained_failure_cause_identified": false,
+    "ethernet_single_board_prediction_validated_by_two_board_data": false
+  },
+  "next": [
+    "Confirm specimen, core closure, DMM stability, connector chain and load reference planes.",
+    "Validate actual scope-chain transfer against independent primary current, with 100 MHz and dense 70–85 MHz coverage.",
+    "Collect paired forward/reversed fixture through and transfer, load reflection, K, pickup, cancellation, repeatability and uncertainty before releasing absolute results.",
+    "Use a fresh one-board B-RJ2 session to compare the four preserved predictions."
+  ]
+}

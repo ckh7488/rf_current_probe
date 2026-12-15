@@ -4,6 +4,7 @@
 | --- | --- |
 | 작업 개요·에이전트 진입 | [README](../README.md) · [AGENTS](../AGENTS.md) · [현재 진행 상태](CURRENT_READINESS.md) |
 | 제작·입고·설치 | [현행 PCB와 기구 CAD](CURRENT_BUILD.md) · [공개 설계 SHA-256](../release/design.sha256) · [설치 BOM](../release/assembly-bom.md) |
+| 10~11월 실험 | [인계·재현](../measurements/bench-2026/README.md) · [파일 색인](../measurements/bench-2026/sweeps.csv) · [하네스와 수신 관찰](../measurements/bench-2026/observation/README.md) · [두 지그와 랜선](../measurements/bench-2026/ethernet/README.md) |
 | RF 프로브 | [설계 백서](RF_CURRENT_PROBE_WHITEPAPER.md) · [10월 27일 직각 SMA 계산](../selected-evidence/sma-simulation/REPORT.md) · [벤치 절차](G2_BENCH_PROCEDURE.md) · [오프라인 분석](../analysis/README.md) |
 | Ethernet VNA | [B-RJ2 사전 예측과 파형](../selected-evidence/ethernet-vna-prediction-v1/README.md) · [네 실측 결선과 비교 도구](../measurements/ethernet-vna/README.md) |
 
